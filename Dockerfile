@@ -7,7 +7,7 @@ RUN apt-get update \
 ENV GEM_HOME=/usr/gem
 ENV PATH="$GEM_HOME/bin/:$PATH" 
 
-RUN gem install bundler -v '4.0.11'
+RUN gem install bundler -v '4.1.1'
 # throw errors if Gemfile has been modified since Gemfile.lock
 RUN bundle config --global frozen 1
 
