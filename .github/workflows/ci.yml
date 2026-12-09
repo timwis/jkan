@@ -10,6 +10,10 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - name: MegaLinter
-        run: ./scripts/lint -c
+        uses: oxsecurity/megalinter/flavors/python@v10.1.0
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+#      - name: MegaLinter
+#        run: ./scripts/lint -c
+#        env:
+#          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
