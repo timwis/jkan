@@ -25,4 +25,4 @@ done
 docker run --rm \
     -e APPLY_FIXES=$APPLY_FIXES \
     -e VALIDATE_ALL_CODEBASE=$VALIDATE_ALL_CODEBASE \
-    -v "$PWD":/tmp/lint oxsecurity/megalinter-python
+    -v "$PWD":/tmp/lint ghcr.io/oxsecurity/megalinter-python:v10
